@@ -1,6 +1,6 @@
 {
-  "name": "EduFlow Africa",
-  "description": "A mobile-first, offline-capable platform for final year project supervision and coursework submission.",
-  "requestFramePermissions": [],
+  "name": "EduFlow",
+  "description": "Paperless submission and marking for universities. Students submit chapters and assignments as PDFs or phone photos; lecturers mark them up on screen with pen, highlights, pinned comments and voice notes. Students fix only what was flagged and resubmit, with no printing, binding or reprinting.",
+  "requestFramePermissions": ["microphone"],
   "majorCapabilities": []
 }
